@@ -1,11 +1,17 @@
 body{
-background-color: darkslategrey;
+background-image: url("https://cdn.pixabay.com/photo/2015/10/22/17/32/smoke-1001664_1280.png");
+    background-size: cover;
+     background-position: center;
+     height: 570px;
+    background-attachment: fixed;
+
 }
 nav{
     /*background-color: dimgray;*/
     display: flex;
     flex-direction: row;
     justify-content: right;
+    text-align: left;
 }
 nav ul{
     display: flex;
@@ -13,16 +19,14 @@ nav ul{
 
 }
 nav ul li{
-    margin: 0 20px;
+    padding: 0 20px;
 }
 nav ul li a{
     text-decoration: none;
     color: white;
 }
 nav ul li a:hover{
-    color: red;
-    padding: 5px 5px;
-    border-radius: 5px;
+    padding: 10px 5px;
     /*background-color: dimgray;*/
 }
 #head{
@@ -31,26 +35,25 @@ nav ul li a:hover{
 }
 .amz-text{
     color: white;
-     font-size: 32px;
-     font-weight: bolder;
      text-align: center;
      text-decoration: none;
-     position:relative ;
+     position:absolute ;
      top: 50%;
-     transform: translateY(-50%);
+     transform: translate(-50%, -50%);
     font-family: Arial,sans-serif;
+    left: 50%;
 }
-.amz-txt{
-    color: white;
-    font-size: 29px;
-    font-weight: bolder;
-     text-align: center;
-     text-decoration: none;
-     position:relative ;
-     top: 50%;
-     transform: translateY(-50%);
-    font-family: Arial,sans-serif;
-}
+/*.amz-txt{*/
+/*    color: white;*/
+/*    font-size: 29px;*/
+/*    font-weight: normal;*/
+/*     text-align: center;*/
+/*     text-decoration: none;*/
+/*     position:relative ;*/
+/*     top: 50%;*/
+/*     transform: translate(-50%, -50%);*/
+/*    font-family: Arial,sans-serif;*/
+/*}*/
 
 button{
     background: red;
@@ -58,28 +61,49 @@ button{
     padding: 10px;
     border-radius: 20px;
     font-size: 15px;
+    border: white;
 }
 select{
 background-color: transparent;
     margin: 1px;
     border: none;
     padding: 2px;
+    color: white;
 }
-.amz-image{
-    background-image: url("/home/emobilis/Downloads/hands-1161112_1280.jpg");
-     background-size: cover;
-     background-position: center;
-     height: 570px;
-     border-radius: 10px;
-     margin: 20px;
-}
+/*select:hover{*/
+/*    color: white;*/
+/*}*/
 #tit{
     color: white;
-    text-align-all: left;
+    text-align: left;
+    display: inline-flex;
+
 }
-nav i{
-    position:relative ;
-     top: 50%;
-     transform: translateY(-50%);
-    align-content: center;
+i{
+    color: white;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: black;
+}
+span{
+    color: red;
+    text-decoration: underline;
+}
+#hit{
+    font-weight: bold;
+    font-size: 35px;
+}
+#hat{
+    padding: 7px;
+    font-weight: normal;
+}
+p{
+    margin: 0;
+}
+.tin{
+    display: flex;
+    justify-content: space-between;
+}
+section{
+    display: inline;
 }
